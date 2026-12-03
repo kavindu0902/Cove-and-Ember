@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cove &amp; Ember - Coastal Seafood &amp; Wood Grill</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" >
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin >
+    
+    <link 
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet">
+
+      <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <span class="brand-name">Cove &amp; Ember</span>
+        <span class="brand-sub">Coastal Grill</span>
+      </a>
+
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation">
+      <label for="nav-toggle" class="nav-burger" aria-hidden="true">
+        <span></span>
+        <span></span>
+      </label>
+
+      <nav class="nav-menu" aria-label="Primary navigation">
+        <a href="#story">Our story</a>
+        <a href="#menu">Menu</a>
+        <a href="#experience">Experience</a>
+        <a href="#visit">Visit</a>
+        <a href="#reserve" class="btn btn-primary btn-sm">Book a Table</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="hero">
+      <div class="container hero-grid">
+
+        <div class="hero-content">
+          <p class="eyebrow">Coastal Seafood &amp; Wood Grill</p>
+          <h1 class="hero-title">
+            From the morning tide to the <em>open flame.</em>
+          </h1>
+          <p class="hero-text">
+            Wild-caught coastal seafood, dry-aged cuts, and wood-fired small plates
+            served in an airy seaside dining room built for unhurried evenings.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#reserve" class="btn btn-primary">Book a Table</a>
+            <a href="#menu" class="btn btn-outline">Explore Menu</a>
+          </div>
+
+          <div class="hero-meta">
+            <div>
+              <strong>Open Tue - Sun</strong>
+              <span>12:00 PM - 10:30 PM</span>
+              </span>
+            </div>
+            <div class="meta-divider"></div>
+              <div>
+                <strong>Sunset Terrace</strong>
+                <span>Walk-ins &amp; Reservations</span>
+              </div>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="hero-frame">
+            <img 
+              src="./images/seafood.jpg"
+              alt="Chargrilled coastal seafood platter with lemon and herbs at Cove and Ember"
+            >
+          </div>
+          <div class="hero-badge">
+            <span class="badge-tag">Daily Catch</span>
+            <p class="badge-title">Grilled Over Coconut Husk &amp; Oak</p>
+          </div>
+      </div>
+    </section>
+
+    <section class="pillars" aria-label="Restaurant Highlights">
+      <div class="container pillars-grid">
+        <div class="pillar-item">
+          <span class="pillar-num">01</span>
+          <div>
+            <h3>Morning Boat Catch</h3>
+            <p>Line-caught reef fish, prawns, and lagoon crab delivered before dawn.</p>
+          </div>
+        </div>
+
+        <div class="pillar-item">
+          <span class="pillar-num">02</span>
+          <div>
+            <h3>Coconut Husk &amp; Oak Fire</h3>
+            <p>Slow-burning natural embers that give every plate a clean Coastal smoke</p>
+          </div>
+        </div>
+
+        <div class="pillar-item">
+          <span class="pillar-num">03</span>
+          <div>
+            <h3>Open-Air Sunset Deck</h3>
+            <p>Breezy oceanfront tables designed for long dinners and cold botanical drinks.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    
+    <section id="story" class="signature-section">
+      <div class="container">
+
+        <div class="section-header">
+          <p class="eyebrow">Our Philosophy &amp; Signatures</p>
+          <h2 class="section-title">Simple coastal ingredients, kissed by fire.</h2>
+          <p class="section-subtitle">
+            We skip heavy sauces and let sea salt, cold-pressed coconut oil, charred citrus,
+            and live wood smoke do the talking.
+          </p>
+        </div>
+
+        <article class="spotlight-row">
+          <div class="spotlight-media">
+            <img
+              src="./images/lobstaer with butter.png"
+              alt="Chargrilled Reef Lobster with smoked garlic herb butter"
+              >
+              <span class="price-pill">Rs. 4,800</span>
+          </div>
+
+          <div class="spotlight-copy">
+            <span class="dish-tag">House Signature • Limited Daily</span>
+            <h3>Ember-Roasted Reef Lobster</h3>
+            <p>
+              Split whole and basted over glowing coconut embers with roasted garlic,
+              curry leaf butter, and crushed sea salt. Served alongside charred lime
+              and warm herb flatbread.
+            </p>
+            <ul class="dish-notes">
+              <li>Caught locally every morning</li>
+              <li>Gluten-free option available</li>
+            </ul>
+          </div>
+        </article>
+
+
+        <article class="spotlight-row spotlight-reverse">
+          <div class="spotlight-media">
+            <img
+              src="./images/coastal pasta.png"
+              alt="Charred Lagoon Prawns with creamy pasta."
+              >
+              <span class="price-pill">Rs. 2,950</span>
+          </div>
+
+          <div class="spotlight-copy">
+            <span class="dish-tag">Chef's Favorite</span>
+            <h3>Creamy pasta with Charred Prawns</h3>
+            <p>
+              Jumbo prawns seared over high heat with a smoky tamarind-chili
+              glaze, creamy pasta, fresh coriander oil.
+            </p>
+            <ul class="dish-notes">
+              <li>Medium coastal spice</li>
+              <li>Pairs best with our Passionfruit Fizz</li>
+            </ul>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <section id="menu" class="menu-section">
+      <div class="container">
+
+        <div class="section-header">
+          <p class="eyebrow">Seasonal Menu</p>
+          <h2 class="section-title">Fresh from the boat &amp; the embers.</h2>
+          <p class="section-subtitle">
+            Filter by course below. Ask your server for today's  whole fish market catch.
+          </p>
+        </div>
+
+        <div class="menu-filter-wrapper">
+          <input type="radio" name="menu-cat" id="tab-all" class="menu-radio" checked>
+          <input type="radio" name="menu-cat" id="tab-starters" class="menu-radio" >
+          <input type="radio" name="menu-cat" id="tab-grill" class="menu-radio" >
+          <input type="radio" name="menu-cat" id="tab-drinks" class="menu-radio" >
+        
+
+        <div class="menu-tab" role="tablist" aria-label="Menu Categories">
+          <label for="tab-all" class="menu-tab">All Offerings</label>
+          <label for="tab-starters" class="menu-tab">Small Plates</label>
+          <label for="tab-grill" class="menu-tab">From the Grill</label>
+          <label for="tab-drinks" class="menu-tab">Coastal Drinks</label>
+        </div>
+
+        <div class="menu-grid">
+
+
+          <div class="menu-items" data-cat="starters">
+            <div class="menu-item-top">
+              <h3>Charred Octopus &amp; Chickpea</h3>
+              <span class="menu-dots" aria-hidden="true"></span>
+              <span class="menu-price">Rs. 2,150</span>
+            </div>
+            <p>Tender ember-grilled tentacles, crispy chickpeas, smoked paprika oil, and preserved lemon</p>
+          </div>
+
+          <div class="menu-item" data-cat="starters">
+            <div class="menu-item-top">
+              <h3>Crispy Lagoon Calamari</h3>
+              <span class="menu-dots" aria-hidden="true"></span>
+              <span class="menu-price">Rs. 1,850</span>
+            </div>
+            <p>Lightly dusted in rice flour and black pepper, served with roasted garlic &amp; lime aioli</p>
+          </div>
+
+          <div class="menu-item" data-cat="starters">
+            <div class="menu-item-top">
+              <h3>Tuna Crudo &amp; Coconut</h3>
+              <span class="menu-dots" aria-hidden="true"></span>
+              <span class="menu-price">Rs. 2,300</span>
+            </div>
+            <p>Line-caught yellowfin sashimi, chilled king coconut dressing, green chili, and toasted sesame.</p>
+          </div>
+
+          <div class="menu-item" data-cat="starters">
+            <div class="menu-item-top">
+              <h3>Wood-Fired Garlic Flatbread</h3>
+              <span class="menu-dots" aria-hidden="true"></span>
+              <span class="menu-price">Rs. 950</span>
+            </div>
+            <p>Blistered sourdough flatbread brushed with roasted garlic, sea salt flakes, and curry leaf.</p>
+          </div>
+ 
+          <div class="menu-item" data-cat="grill">
+            <div class="menu-item-top">
+              <h3>Whole Grilled Red Snapper</h3>
+              <span class="menu-dots" aria-hidden="true"></span>
+              <span class="menu-price">Rs. 3,900</span>
+            </div>
+            <p>Butterflied and cooked over coconut husks with lemongrass, ginger, and charred lime.</p>
+          </div>
+
+          <div class="menu-item" data-cat="grill">
+            <div class="menu-item-top">
+              <h3>Smoked Barramundi Fillet</h3>
+              <span class="menu-dots" aria-hidden="true"></span>
+              <span class="menu-price">Rs. 3,450</span>
+            </div>
+            <p>Crisp-skinned fillet over warm herbed baby potatoes, wilted greens, and caper butter.</p>
+          </div>
+
+          <div class="menu-item" data-cat="grill">
+            <div class="menu-item-top">
+              <h3>Negombo Crab &amp; Linguine</h3>
+              <span class="menu-dots" aria-hidden="true"></span>
+              <span class="menu-price">Rs. 3,600</span>
+            </div>
+            <p>Hand-picked blue swimmer crab tossed with bronze-die pasta, cherry tomatoes, chili, and basil.</p>
+          </div>
+
+          <div class="menu-item" data-cat="grill">
+            <div class="menu-item-top">
+              <h3>Ember-Charred Ribeye (250g)</h3>
+              <span class="menu-dots" aria-hidden="true"></span>
+              <span class="menu-price">Rs. 5,400</span>
+            </div>
+            <p>Grass-fed striploin seared over oak embers with crushed black pepper jus and roasted shallots.</p>
+          </div>
+
+          <div class="menu-item" data-cat="drinks">
+            <div class="menu-item-top">
+              <h3>Salted Passionfruit Fizz</h3>
+              <span class="menu-dots" aria-hidden="true"></span>
+              <span class="menu-price">Rs. 980</span>
+            </div>
+            <p>Fresh local passionfruit pulp, sparkling soda, crushed mint, and a sea-salt rim.</p>
+          </div>
+
+          <div class="menu-item" data-cat="drinks">
+            <div class="menu-item-top">
+              <h3>Smoked Pineapple &amp; Ginger</h3>
+              <span class="menu-dots" aria-hidden="true"></span>
+              <span class="menu-price">Rs. 1,050</span>
+            </div>
+            <p>Grill-caramelized pineapple juice shaken with cold-pressed ginger, lime, and tonic.</p>
+          </div>
+
+          <div class="menu-item" data-cat="drinks">
+            <div class="menu-item-top">
+              <h3>King Coconut &amp; Lemongrass</h3>
+              <span class="menu-dots" aria-hidden="true"></span>
+              <span class="menu-price">Rs. 850</span>
+            </div>
+            <p>Chilled thambili infused with bruised lemongrass, kaffir lime leaf, and wildflower honey.</p>
+          </div>
+
+          <div class="menu-item" data-cat="drinks">
+            <div class="menu-item-top">
+              <h3>Coastal Cold Brew Tonic</h3>
+              <span class="menu-dots" aria-hidden="true"></span>
+              <span class="menu-price">Rs. 920</span>
+            </div>
+            <p>16-hour single-origin cold brew layered over botanical tonic water and orange peel.</p>
+          </div>
+
+        </div>
+      </div>
+      </div>
+    </section>
+    <section id="experience" class="experience-section">
+      <div class="container">
+
+        <div class="section-header">
+          <p class="eyebrow">The Experience</p>
+          <h2 class="section-title">Golden hour by the water.</h2>
+          <p class="section-subtitle">
+            Warm timber, sea breeze, and unhurried plates-whether it's a quiet coastal lunch
+            or a long evening celebration.
+          </p>
+        </div>
+        
+        <div class="bento-grid">
+
+          <div class="bento-photo">
+            <img
+            src="./images/dinning1.png"
+            alt="Cove and Ember dining tables set for evening coastal dinner"
+            >
+          </div>
+
+          <div class="bento-card bento-quote">
+            <span class="quote-mark" aria-hidden="true"></span>
+            <blockquote>
+              "Easily the best seafood grill we’ve visited all year. The ember-roasted
+              lobster and salted passionfruit fizz felt effortless, warm, and memorable."
+            </blockquote>
+            <div class="quote-author">
+              <strong>Nadeesha Perera</strong>
+              <span>Dinner Guest • Coastal Weekend Trip</span>
+            </div>
+          </div>
+
+          <div class="bento-card bento-note">
+            <span class="dish-tag">Private &amp; Group Tables</span>
+            <h3>Intimate Gatherings</h3>
+            <p>
+              Planning a birthday dinner or coastal get-together for 8 to 18 guests? We set
+              aside shaded corner tables with custom family-style platters.
+            </p>
+            <a href="#reserve" class="text-link">Plan a table →</a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+    <section id="visit" class="visit-section">
+      <div class="container visit-grid">
+
+        <div class="visit-info">
+          <p class="eyebrow">Visit &amp; Hours</p>
+          <h2 class="section-title">Find us by the shore.</h2>
+          <p class="section-subtitle">
+            Drop in for a cold drink after the beach or book ahead for sunset seating on
+            the terrace.
+          </p>
+
+          <div class="info-blocks">
+            <div class="info-block">
+              <h3>Location</h3>
+              <p>24 Harbor View Road, Negombo Coast<br />Western Province, Sri Lanka</p>
+            </div>
+
+            <div class="info-block">
+              <h3>Opening Hours</h3>
+              <p>
+                <strong>Tue - Fri:</strong> 12:00 PM - 10:30 PM<br>
+                <strong>Sat - Sun:</strong> 11:30 AM - 11:00 PM<br>
+                <strong>Monday:</strong> Closed (Boat &amp; Kitchen Prep)
+              </p>
+            </div>
+
+            <div class="info-block">
+              <h3>Direct Line</h3>
+              <p>
+                <a href="tel:+94771234567" class="inline-link">+94 77 123 4567</a><br />
+                <a
+                href="https://wa.me/94771234567?text=Hi%20Cove%20%26%20Ember%2C%20I%27d%20like%20to%20ask%20about%20a%20table."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-link"
+                >
+                Message on WhatsApp →
+               </a>
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div id="reserve" class="reserve-card">
+          <span class="dish-tag">Table Resevations</span>
+          <h3>Reserve Your Table</h3>
+          <p class="reserve-sub">
+            Fill in your preferred details and send your booking request straight to our
+            team on WhatsApp.
+          </p>
+
+          <form
+            class="reserve-form"
+            action="https://wa.me/94771234567"
+            method="get"
+            target="_blank"
+          >
+            <div class="form-row">
+              <div class="form-field">
+                <label for="guest-name">Your Name</label>
+                <input
+                  type="text"
+                  id="guest-name"
+                  name="name"
+                  placeholder="e.g. kavindu"
+                  required
+                >
+              </div>
+
+              <div class="form-field">
+                <label for="guest-count">Guests</label>
+                <select id="guest-count" name="guests">
+                  <option value="2 guests">2 Guests</option>
+                  <option value="4 Guests" selected>4 Guests</option>
+                  <option value="6 Guests">6 Guests</option>
+                  <option value="8+ Guests">8+ Guests (Group)</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="reserve-notes">Seating or Dietary Notes (Optional)</label>
+              <input type="text" id="reserve-notes" name="text" placeholder="Terrace table, seafood allergy, birthday...">
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">Request Table via WhatsApp</button>
+        
+          </form>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <span class="footer-logo">Cove &amp; Ember</span>
+          <p>Fresh catch, open flame, ocean air. Coastal dining crafted with care.</p>
+        </div>
+
+        <div class="footer-links">
+          <h4>Explore</h4>
+          <a href="#story">Our Story</a>
+          <a href="#menu">Menu</a>
+          <a href="#experience">Experience</a>
+          <a href="#visit">Visit &amp; Book</a>
+        </div>
+
+        <div class="footer-links">
+          <h4>Connects</h4>
+          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a>
+          <a href="https://facebook.com" target="_blank" rel="noopener noreferrer">Facebook</a>
+          <a href="https://wa.me/94771234567" target="_blank" rel="noopener noreferrer">WhatsApp Concierge</a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Cove &amp; Ember. Demo concept by Kavindu.</p>
+        <a href="#top" class="back-to-top">Back to top ↑</a>
+      </div>
+    </div>
+  </footer>
+    
+</body>
+</html>
